@@ -1,4 +1,4 @@
-package dev.danvega.contentcalendar.repository;
+package dev.kasso.contentcalendar.repository;
 
 import java.sql.ResultSet;
 import java.sql.SQLException;
@@ -8,9 +8,9 @@ import java.util.List;
 import org.springframework.jdbc.core.JdbcTemplate;
 import org.springframework.stereotype.Repository;
 
-import dev.danvega.contentcalendar.model.Content;
-import dev.danvega.contentcalendar.model.Status;
-import dev.danvega.contentcalendar.model.Type;
+import dev.kasso.contentcalendar.model.Content;
+import dev.kasso.contentcalendar.model.Status;
+import dev.kasso.contentcalendar.model.Type;
 
 @Repository
 public class ContentJdbcTemplateRepository {

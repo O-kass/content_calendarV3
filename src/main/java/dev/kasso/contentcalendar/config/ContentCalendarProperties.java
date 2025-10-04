@@ -1,4 +1,4 @@
-package dev.danvega.contentcalendar.config;
+package dev.kasso.contentcalendar.config;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 

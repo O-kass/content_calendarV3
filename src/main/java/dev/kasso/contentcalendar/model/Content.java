@@ -1,4 +1,4 @@
-package dev.danvega.contentcalendar.model;
+package dev.kasso.contentcalendar.model;
 
 import java.time.LocalDateTime;
 

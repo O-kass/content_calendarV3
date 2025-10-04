@@ -1,4 +1,4 @@
-package dev.danvega.contentcalendar.config;
+package dev.kasso.contentcalendar.config;
 
 import java.io.InputStream;
 import java.util.List;
@@ -9,8 +9,8 @@ import org.springframework.stereotype.Component;
 import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
-import dev.danvega.contentcalendar.model.Content;
-import dev.danvega.contentcalendar.repository.ContentRepository;
+import dev.kasso.contentcalendar.model.Content;
+import dev.kasso.contentcalendar.repository.ContentRepository;
 /*
  *  DataLoader class is responsible for initializing the content database by 
  * loading data from a specified JSON file when the Spring Boot application 

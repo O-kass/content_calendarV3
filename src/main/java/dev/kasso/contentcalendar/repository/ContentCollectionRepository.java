@@ -1,4 +1,4 @@
-package dev.danvega.contentcalendar.repository;
+package dev.kasso.contentcalendar.repository;
 
 import java.time.LocalDateTime;
 import java.util.ArrayList;
@@ -7,9 +7,9 @@ import java.util.Optional;
 
 import org.springframework.stereotype.Repository;
 
-import dev.danvega.contentcalendar.model.Content;
-import dev.danvega.contentcalendar.model.Status;
-import dev.danvega.contentcalendar.model.Type;
+import dev.kasso.contentcalendar.model.Content;
+import dev.kasso.contentcalendar.model.Status;
+import dev.kasso.contentcalendar.model.Type;
 import jakarta.annotation.PostConstruct;
 /*
  * The ContentCollectionRepository class functions as an in-memory data repository 
